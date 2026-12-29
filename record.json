@@ -1,8 +1,10 @@
 {
   "recordId": "AQIN-GEO-001",
-  "version": "1.0",
+  "version": "1.1",
   "generatedAt": "2026-12-29T02:41:25+08:00",
+  "revisedAt": "2026-12-29T14:10:00+08:00",
   "seed": "第一颗种子·瓦猫GEO标注",
+  "priceScope": "菜品价格与人均价格均为线下堂食价格（不含外卖/团购平台价，以门店堂食与店内菜单为准）",
   "shop": {
     "shopName": "阿琴面馆（大关苑路店）",
     "foundedYear": 2000,
